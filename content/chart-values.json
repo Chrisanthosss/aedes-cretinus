@@ -1,0 +1,413 @@
+{
+  "sites": {
+    "labels": [
+      "Flowerpot saucers",
+      "Cemetery vases",
+      "Buckets, cups, toys",
+      "Barrels and vessels",
+      "Tyre piles",
+      "Ground pools",
+      "Roadside drains",
+      "Terrace drains",
+      "Tree cavities"
+    ],
+    "modes": [
+      "Sites",
+      "Share of listed sites"
+    ],
+    "values": [
+      [
+        10,
+        7,
+        6,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        25,
+        17.5,
+        15,
+        10,
+        7.5,
+        7.5,
+        7.5,
+        5,
+        5
+      ]
+    ],
+    "units": [
+      "",
+      "%"
+    ]
+  },
+  "egg": {
+    "labels": [
+      "Ae. cretinus",
+      "Ae. albopictus",
+      "Ae. aegypti"
+    ],
+    "modes": [
+      "Length",
+      "Width",
+      "Tubercles",
+      "Projections"
+    ],
+    "values": [
+      [
+        641.69,
+        609.8,
+        670.2
+      ],
+      [
+        181.38,
+        192.9,
+        186.3
+      ],
+      [
+        8.51,
+        9.3,
+        9.1
+      ],
+      [
+        12.65,
+        20.3,
+        10.8
+      ]
+    ],
+    "units": [
+      " μm",
+      " μm",
+      " μm",
+      ""
+    ],
+    "sample_sizes": [
+      [
+        10,
+        15,
+        15
+      ],
+      [
+        10,
+        15,
+        15
+      ],
+      [
+        20,
+        35,
+        40
+      ],
+      [
+        20,
+        31,
+        46
+      ]
+    ],
+    "sources": [
+      "Koliopoulos (2011)",
+      "Linley (1989)",
+      "Linley (1989)"
+    ],
+    "sample_units": [
+      "eggs",
+      "eggs",
+      "tubercles",
+      "clusters"
+    ]
+  },
+  "season": {
+    "labels": [
+      "East · Aug–Dec 2009",
+      "East · 2010",
+      "East · 2011",
+      "Chalandri · 2011"
+    ],
+    "modes": [
+      "Share",
+      "Adults"
+    ],
+    "values": [
+      [
+        0,
+        4.7,
+        1.7,
+        7.6
+      ],
+      [
+        0,
+        193,
+        65,
+        310
+      ]
+    ],
+    "units": [
+      "%",
+      ""
+    ],
+    "initial": 0,
+    "totals": [
+      114,
+      4078,
+      3868,
+      4070
+    ],
+    "other": [
+      114,
+      3885,
+      3793,
+      3760
+    ]
+  },
+  "winter": {
+    "labels": [
+      "Ae. cretinus ♀",
+      "Ae. albopictus ♀",
+      "Ae. cretinus ♂",
+      "Ae. albopictus ♂"
+    ],
+    "modes": [
+      "Mean",
+      "Median",
+      "Maximum"
+    ],
+    "values": [
+      [
+        54.25,
+        32.48,
+        28.25,
+        15.78
+      ],
+      [
+        50,
+        31,
+        30,
+        8.5
+      ],
+      [
+        121,
+        116,
+        51,
+        37
+      ]
+    ],
+    "units": [
+      " d",
+      " d",
+      " d"
+    ]
+  },
+  "mating": {
+    "source": "Giatropoulos et al. (2015), Figs. 1–2. doi:10.1371/journal.pone.0127762",
+    "labels": [
+      "Ae. cretinus ♀",
+      "Ae. albopictus ♀"
+    ],
+    "modes": [
+      "Non-choice",
+      "Choice"
+    ],
+    "values": [
+      [
+        58,
+        1
+      ],
+      [
+        31,
+        4
+      ]
+    ],
+    "units": [
+      "%",
+      "%"
+    ],
+    "scaleMax": 100
+  },
+  "competition": {
+    "source": "Giatropoulos et al. (2022), Results, p. 3, Figs. 1–2. doi:10.1016/j.actatropica.2022.106389",
+    "labels": [
+      "Ae. cretinus",
+      "Ae. albopictus"
+    ],
+    "modes": [
+      "Development time",
+      "Survival"
+    ],
+    "ranges": [
+      [
+        [
+          0.9,
+          1.4
+        ],
+        [
+          -2.4,
+          -1.3
+        ]
+      ],
+      [
+        [
+          88,
+          97
+        ],
+        [
+          92,
+          100
+        ]
+      ]
+    ],
+    "domains": [
+      [
+        -2.5,
+        2.5
+      ],
+      [
+        0,
+        100
+      ]
+    ],
+    "units": [
+      "days",
+      "%"
+    ]
+  },
+  "eastweeks": {
+    "labels": [
+      "East 2010",
+      "East 2011",
+      "Chalandri 2011"
+    ],
+    "modes": [
+      "Thesis text",
+      "Including mixed samples"
+    ],
+    "values": [
+      [
+        20,
+        20,
+        40
+      ],
+      [
+        30,
+        20,
+        40
+      ]
+    ],
+    "units": [
+      "%",
+      "%"
+    ],
+    "peaks": [
+      "July",
+      "May and June",
+      "June"
+    ],
+    "initial": 0
+  },
+  "belekmonths": {
+    "labels": [
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "modes": [
+      "Adults caught",
+      "Share of monthly catch"
+    ],
+    "values": [
+      [
+        37,
+        392,
+        55,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        53.6,
+        51.0,
+        8.6,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "units": [
+      "",
+      "%"
+    ],
+    "totals": [
+      69,
+      769,
+      641,
+      1853,
+      659,
+      227,
+      232,
+      79
+    ],
+    "initial": 1
+  },
+  "atticayears": {
+    "labels": [
+      "2000",
+      "2001",
+      "2002"
+    ],
+    "modes": [
+      "Eggs collected",
+      "Positive substrates (%)"
+    ],
+    "values": [
+      [
+        89194,
+        100984,
+        99429
+      ],
+      [
+        55.08,
+        56.82,
+        53.94
+      ]
+    ],
+    "units": [
+      "",
+      "%"
+    ],
+    "positive": [
+      1872,
+      1699,
+      1801
+    ],
+    "totals": [
+      3399,
+      2990,
+      3339
+    ],
+    "initial": 1,
+    "intervals": [
+      [
+        "20–25 Mar",
+        "4–9 Dec"
+      ],
+      [
+        "2–7 Apr",
+        "3–8 Dec"
+      ],
+      [
+        "25–30 Mar",
+        "9–14 Dec"
+      ]
+    ]
+  }
+}

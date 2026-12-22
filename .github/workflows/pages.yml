@@ -1,0 +1,146 @@
+name: Build and verify the book
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Build both readers and check the public files
+        run: |
+          python3 build.py
+          python3 tests/validate.py
+          python3 tests/seo_checks.py
+          node tests/reader.cjs
+          python3 tests/release.py
+      - name: Rehearse clean builds and alternative paths
+        run: python3 tests/check-project-paths.py
+      - name: Check optional counter wiring without network requests
+        env:
+          COUNTER_URL: https://ac-test.localtest.workers.dev
+        run: |
+          python3 build.py
+          python3 tests/validate.py
+          python3 tests/release.py
+
+  build-pages:
+    needs: verify
+    if: github.repository == 'Chrisanthosss/aedes-cretinus' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Verify the exact Pages build
+        env:
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+          COUNTER_URL: ${{ vars.COUNTER_URL }}
+          PAGES_COMMIT: ${{ github.sha }}
+        run: |
+          test -n "$PAGES_BASE_URL"
+          python3 build.py
+          python3 tests/validate.py
+          python3 tests/seo_checks.py
+          node tests/reader.cjs
+          python3 tests/release.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+
+  deploy:
+    needs: build-pages
+    if: github.repository == 'Chrisanthosss/aedes-cretinus' && github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      # A slow older build must not evict a newer pending deployment.
+      queue: max
+      cancel-in-progress: false
+    steps:
+      # Verify freshness AFTER acquiring the deployment slot, including reruns.
+      - name: Confirm that this revision is still main
+        id: latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          head_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          [[ "$head_sha" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          if [[ "$head_sha" == "$GITHUB_SHA" ]]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipped superseded commit $GITHUB_SHA. Current main is $head_sha." >> "$GITHUB_STEP_SUMMARY"
+            echo "current=false" >> "$GITHUB_OUTPUT"
+          fi
+      - id: deployment
+        if: steps.latest.outputs.current == 'true'
+        uses: actions/deploy-pages@v4
+      - name: Check the published revision, chapter, bookmark, 404 and sitemap
+        if: steps.latest.outputs.current == 'true'
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -euo pipefail
+          base="https://chrisanthosss.github.io/aedes-cretinus/"
+          echo "Deployed $GITHUB_SHA to $base" >> "$GITHUB_STEP_SUMMARY"
+          [[ "${PAGE_URL%/}/" == "$base" ]] || exit 1
+          fetch_page() {
+            local status
+            status=$(curl -sS --max-time 12 -o "$2" -w '%{http_code}' "${base}$1?rev=$GITHUB_SHA") || return 1
+            [[ "$status" == "$3" ]]
+          }
+          check_pages() {
+            local revision="<meta name=\"book-commit\" content=\"$GITHUB_SHA\">"
+            fetch_page "" home.html 200 || return 1
+            grep -Fq "$revision" home.html || return 1
+            fetch_page ecological-hypotheses.html chapter.html 200 || return 1
+            grep -Fq "$revision" chapter.html || return 1
+            grep -Fq 'id="hypothesis"' chapter.html || return 1
+            fetch_page "missing-$GITHUB_SHA.html" missing.html 404 || return 1
+            grep -Fq 'name="robots" content="noindex"' missing.html || return 1
+            grep -Fq "href=\"${base}references.html#subject-index\"" missing.html || return 1
+            fetch_page sitemap.xml sitemap.xml 200 || return 1
+            python3 - "$base" <<'PY'
+          import sys
+          from xml.etree import ElementTree as ET
+          base = sys.argv[1]
+          root = ET.parse("sitemap.xml").getroot()
+          ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+          urls = [node.findtext(ns + "loc") or "" for node in root.findall(ns + "url")]
+          valid = (root.tag == ns + "urlset" and len(set(urls)) == len(urls) == 16
+                   and base in urls and base + "ecological-hypotheses.html" in urls
+                   and all(url.startswith(base) for url in urls))
+          sys.exit(0 if valid else 1)
+          PY
+          }
+          for delay in 0 5 10 20 30 45; do
+            sleep "$delay"
+            if check_pages; then
+              echo "Public revision and sitemap confirmed." >> "$GITHUB_STEP_SUMMARY"
+              echo "Chapter 8, bookmark #hypothesis and 404 recovery confirmed." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          done
+          echo "::warning::Deployment completed. Live check inconclusive. Check the public site after CDN refresh."
+          echo "Live check inconclusive. Recheck both revisions, #hypothesis, 404 recovery and the sitemap." >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,226 @@
+{
+  "title": "Overwintering survival of adults of Aedes albopictus and Aedes cretinus (Diptera: Culicidae) in a sheltered microclimate in northern Attica, Greece",
+  "authors": [
+    "Athanasios GIATROPOULOS",
+    "Chrisanthos LYMPEROPOULOS",
+    "Ilias KIOULOS",
+    "Antonios MICHAELAKIS",
+    "Georgios BALATSOS",
+    "Dimitrios PAPACHRISTOS",
+    "George KOLIOPOULOS"
+  ],
+  "journal": "European Journal of Entomology",
+  "volume": 122,
+  "year": 2025,
+  "article": "https://doi.org/10.14411/eje.2025.020",
+  "source": "https://www.eje.cz/pdfs/eje/2025/01/20.pdf",
+  "license": "CC BY 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+  "pdf": {
+    "file": "Giatropoulos-et-al-2025.pdf",
+    "bytes": 2315092,
+    "sha256": "b850c44aa65cde39065e3220dc102e1071744472ffd53fe453190bdbaa3fd015"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "journalPage": 154,
+      "label": "Abstract and introduction",
+      "image": {
+        "file": "pages/01.webp",
+        "bytes": 499830,
+        "sha256": "adcbfa8044cb7a22f7bfe5505a8a502b487b475f329f657771654eabfaf3eaca"
+      },
+      "thumbnail": {
+        "file": "thumbs/01.webp",
+        "bytes": 44868,
+        "sha256": "bbc64d08fdb8c551fb2190359d46ea169e644c6f8dfaa08b18e3b51405074acd"
+      },
+      "vector": {
+        "file": "vector/01.svg",
+        "bytes": 804118,
+        "sha256": "71c1007eb02e074d746b707cb8b31b7220294d8579dcc6d9daef561524f1044e"
+      }
+    },
+    {
+      "page": 2,
+      "journalPage": 155,
+      "label": "Background on mosquito overwintering in Greece",
+      "image": {
+        "file": "pages/02.webp",
+        "bytes": 716112,
+        "sha256": "ff1a86f0c97155f7e23a28f380c2dafc29322818eeb230f96d1880d6ef211b1e"
+      },
+      "thumbnail": {
+        "file": "thumbs/02.webp",
+        "bytes": 57922,
+        "sha256": "9bbf86b8cfe3da3a94171908765ed4ff1bd00696c6a59bf21e374b14de9edac2"
+      },
+      "vector": {
+        "file": "vector/02.svg",
+        "bytes": 765319,
+        "sha256": "c63d67b38a01147c33a6c6aa3309cab7d936a2e9594fd147280ff62aac45f1a0"
+      }
+    },
+    {
+      "page": 3,
+      "journalPage": 156,
+      "label": "Collection sites, map and study populations",
+      "image": {
+        "file": "pages/03.webp",
+        "bytes": 422242,
+        "sha256": "f6e8d57bfe937521c86a7f591939275e7d4c444e9ed3ff3c2441209242ac1340"
+      },
+      "thumbnail": {
+        "file": "thumbs/03.webp",
+        "bytes": 34458,
+        "sha256": "029efaa7a5222a6f2f3b447e5d8144c2a6d320cb4060c06bb1492e4ba1e39028"
+      },
+      "vector": {
+        "file": "vector/03.svg",
+        "bytes": 722363,
+        "sha256": "b07e881bf8c9355f8d3236aeab00c009cc29a99ca23f79f6077d523f6ee460ad"
+      }
+    },
+    {
+      "page": 4,
+      "journalPage": 157,
+      "label": "Winter temperatures and lifespan by sex and species in Table 1",
+      "image": {
+        "file": "pages/04.webp",
+        "bytes": 562586,
+        "sha256": "37a4881a0400ac493c1169e1ccb69e349fde64a243d98b10c2d66299a0c1d424"
+      },
+      "thumbnail": {
+        "file": "thumbs/04.webp",
+        "bytes": 44718,
+        "sha256": "806c80fce460e1185571734ce22d8c001d4a200af40019c9fdada13431268ad7"
+      },
+      "vector": {
+        "file": "vector/04.svg",
+        "bytes": 1065239,
+        "sha256": "ef145114c5aed87ab7f50ac6c7768c089d866aa3968ad25c0a08bb861536e331"
+      }
+    },
+    {
+      "page": 5,
+      "journalPage": 158,
+      "label": "Kaplan–Meier survival curves in Figure 4 and spring survival",
+      "image": {
+        "file": "pages/05.webp",
+        "bytes": 479930,
+        "sha256": "78989ef5ee4c787bd5556dcbfa36de78348f002b073ae30daf51ba27527c84e1"
+      },
+      "thumbnail": {
+        "file": "thumbs/05.webp",
+        "bytes": 40280,
+        "sha256": "49b4a91dce11d091e58b279fdd2234f79e20beff8bb6d2d64e227c794d08f9b5"
+      },
+      "vector": {
+        "file": "vector/05.svg",
+        "bytes": 1113448,
+        "sha256": "5d4bd327980b2fcd90e690fa05b814ded0065f745abfcf71f63c191f6a0e8b19"
+      }
+    },
+    {
+      "page": 6,
+      "journalPage": 159,
+      "label": "Discussion of winter survival and spring activity",
+      "image": {
+        "file": "pages/06.webp",
+        "bytes": 705310,
+        "sha256": "71a5776f45bba4603fd4e3b4e0a55ee9edcb9db2c56c79fb8aea100829f9a2aa"
+      },
+      "thumbnail": {
+        "file": "thumbs/06.webp",
+        "bytes": 57008,
+        "sha256": "fe1d3dd1731895877e22089d3b44b41c42064ff7376c4dc6ebf6a3067c6200ff"
+      },
+      "vector": {
+        "file": "vector/06.svg",
+        "bytes": 758854,
+        "sha256": "1248054bf95a7fcbba9c79633d5f3c7766e37c7fd40bbd77dd2d04929b2eba6d"
+      }
+    },
+    {
+      "page": 7,
+      "journalPage": 160,
+      "label": "Study limitations, acknowledgements and references",
+      "image": {
+        "file": "pages/07.webp",
+        "bytes": 687938,
+        "sha256": "88e1871af4658d1027c35c2979df3b2f0011ea2f346e1c70a65e724ecd52a270"
+      },
+      "thumbnail": {
+        "file": "thumbs/07.webp",
+        "bytes": 54502,
+        "sha256": "f7fb54c6db8e32d65021262279f23f719e6c204ae04cbec72dbdbf9fef537512"
+      },
+      "vector": {
+        "file": "vector/07.svg",
+        "bytes": 897001,
+        "sha256": "8b6a0253e682a7ebe46d5e799508a8658f1c98a6e4bfef4d2fc5820a3b14b6bd"
+      }
+    },
+    {
+      "page": 8,
+      "journalPage": 161,
+      "label": "References continued",
+      "image": {
+        "file": "pages/08.webp",
+        "bytes": 662828,
+        "sha256": "c7f0e6be9150e79824578a5473935a12448a55dffb10ec0ebdf9b6db94aafe32"
+      },
+      "thumbnail": {
+        "file": "thumbs/08.webp",
+        "bytes": 51098,
+        "sha256": "1140ff9ec81a16ba108ce5ea4b35538b514cbb182a7fd743f68f6a8ec3423321"
+      },
+      "vector": {
+        "file": "vector/08.svg",
+        "bytes": 916508,
+        "sha256": "690551b686948cce3f5de11a19f772e41e2ac59dc2c6f7bb6b0e5723e7c8df2e"
+      }
+    },
+    {
+      "page": 9,
+      "journalPage": 162,
+      "label": "References and monthly weather data in Table S1",
+      "image": {
+        "file": "pages/09.webp",
+        "bytes": 531066,
+        "sha256": "f4f0f9a67fa82b2f6bf53644e3b7708dfe1dbb7e357a6454cc5a8e0a6cc288de"
+      },
+      "thumbnail": {
+        "file": "thumbs/09.webp",
+        "bytes": 42316,
+        "sha256": "ba525d4a18f0d52f0aa0220f98be83de701c4c6fb75948ddba60b58c02b3b99d"
+      },
+      "vector": {
+        "file": "vector/09.svg",
+        "bytes": 847214,
+        "sha256": "aa647c64931116864915367304039b6a5cd7e16ca4149a4646ea3e6b487ae85b"
+      }
+    },
+    {
+      "page": 10,
+      "journalPage": 163,
+      "label": "Daily weather measurements and photographs of the site in Figures S1 and S2",
+      "image": {
+        "file": "pages/10.webp",
+        "bytes": 277736,
+        "sha256": "131c7483b6d02e30f2d1c0049c9b6e23fe1d05780977b93891808996f72d65d6"
+      },
+      "thumbnail": {
+        "file": "thumbs/10.webp",
+        "bytes": 20942,
+        "sha256": "154f8517e8e156f580f22b611d8aa93c646e64f333b72c9fb81f97799f863eca"
+      },
+      "vector": {
+        "file": "vector/10.svg",
+        "bytes": 1594719,
+        "sha256": "c8becb409987aedb8a220bdf8b72691f6cb2d8c3bb9410746c869aaa491dcf68"
+      }
+    }
+  ]
+}

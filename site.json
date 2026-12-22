@@ -1,0 +1,106 @@
+{
+  "base_url": "https://chrisanthosss.github.io/aedes-cretinus/",
+  "book": "Aedes cretinus in Greece",
+  "author": "Chrysanthos Lymperopoulos",
+  "version": "8.3",
+  "counter_url": "",
+  "google_verification": "6fslnq3X3tmiqSH2RJz-Kr_5F5KucXUKGgGksCnNjj4",
+  "chapters": [
+    [
+      "preface",
+      "index.html",
+      "Aedes cretinus in Greece | Identification and ecology",
+      "An illustrated ebook on the native mosquito Aedes cretinus in Greece. Compare it with Aedes albopictus and explore its distribution, habitats and winter survival."
+    ],
+    [
+      "history-distribution",
+      "distribution.html",
+      "Aedes cretinus distribution in Greece and beyond",
+      "Trace Aedes cretinus from its original description to records in Crete, Attica and the eastern Mediterranean. See which Black Sea records are documented."
+    ],
+    [
+      "form-behaviour",
+      "identification.html",
+      "Aedes cretinus vs Aedes albopictus | Adult identification",
+      "Compare the thoracic markings and tarsal claws of female Aedes cretinus and Aedes albopictus. See how angle and wear can hide key features in photographs."
+    ],
+    [
+      "eggs-habitats",
+      "eggs-and-habitats.html",
+      "Aedes cretinus eggs, larval habitats and behaviour",
+      "See egg micrographs, compare measurements of three Aedes species and explore records from tree holes, garden containers and other larval sites in Greece."
+    ],
+    [
+      "seasonal-ecology",
+      "seasonality-in-attica.html",
+      "Aedes cretinus in Athens and northern Attica | Seasonal records",
+      "When was Aedes cretinus recorded in Athens and Chalandri? Compare survey years, weekly peaks and the share of adults identified from collected eggs."
+    ],
+    [
+      "ecological-studies",
+      "species-interactions.html",
+      "Aedes cretinus | Mating interference and larval competition",
+      "Compare laboratory studies of Aedes cretinus and Aedes albopictus. Charts show mating interference, development times and survival to adulthood."
+    ],
+    [
+      "winter-survival",
+      "winter-survival.html",
+      "Can adult Aedes cretinus survive winter in Attica?",
+      "Read the winter survival study from Chalandri. Compare lifespan, Kaplan–Meier curves and survival into March for Aedes cretinus and Aedes albopictus."
+    ],
+    [
+      "photographic-evidence",
+      "photographic-evidence.html",
+      "Aedes cretinus images | Adult markings and tarsal claws",
+      "Examine close-ups of adult Aedes cretinus, including the thorax and tarsal claws. See why some field photographs leave the species in doubt."
+    ],
+    [
+      "my-hypotheses",
+      "ecological-hypotheses.html",
+      "Why does the share of Aedes cretinus fall in summer?",
+      "Why does Aedes cretinus make up a smaller share of summer records in northern Attica? Explore water loss, competition, seasonal activity and winter survival."
+    ],
+    [
+      "recent",
+      "research.html",
+      "Aedes cretinus research since 2025 | Greece and beyond",
+      "Review recent research on Aedes cretinus in Greece, Cyprus, Armenia and Türkiye, including field records, identification and adult winter survival."
+    ],
+    [
+      "long-surveys",
+      "long-term-surveys.html",
+      "Aedes cretinus seasonality | Surveys in Attica and Belek",
+      "Compare the first and last records of Aedes cretinus, peak weeks in Athens, monthly adult catches in Belek and annual egg counts in Attica."
+    ],
+    [
+      "references",
+      "references.html",
+      "Aedes cretinus | References and subject index",
+      "Find research articles, PhD thesis pages, figure credits and a subject index linking to the evidence on Aedes cretinus in Greece."
+    ],
+    [
+      "archive",
+      "image-archive.html",
+      "Aedes cretinus image archive | Photographs and plates",
+      "Browse adult photographs, microscopy, comparative plates and study figures from the illustrated account of Aedes cretinus in Greece."
+    ],
+    [
+      "contributors",
+      "research-contributions.html",
+      "Greek research contributions to the study of Aedes cretinus",
+      "Meet researchers whose work has documented the taxonomy, distribution, ecology and seasonal activity of Aedes cretinus in Greece and Cyprus."
+    ],
+    [
+      "thanks",
+      "acknowledgments.html",
+      "Aedes cretinus in Greece | Acknowledgments",
+      "Read about the origins of the winter survival study and the researchers and photographers who contributed observations, advice and images."
+    ],
+    [
+      "contact",
+      "contact.html",
+      "Contact Chrysanthos Lymperopoulos | Aedes cretinus in Greece",
+      "Contact Chrysanthos Lymperopoulos about this illustrated account of Aedes cretinus or suggest a correction to a reference, figure or section."
+    ]
+  ]
+}

@@ -1,0 +1,25 @@
+offline/
+__pycache__/
+*.pyc
+.DS_Store
+.openai/
+
+# Private package, local reports, secrets and backups
+/counter/
+/checks/
+/print/
+/tables/
+/previous-notes/
+/Counter-08-Setup.html
+/Aedes-cretinus-V*
+/START-HERE.md
+/SHA256SUMS.txt
+/*-EL.md
+/*.zip
+*.sqlite*
+*.sql
+.env
+.env.*
+.dev.vars*
+*.pem
+*.key

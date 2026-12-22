@@ -1,0 +1,198 @@
+{
+  "crete-thanks": {
+    "file": "crete-thanks.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "mp-detail": {
+    "file": "mp-detail.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "mp-adult": {
+    "file": "mp-adult.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "cover": {
+    "file": "cover.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "front": {
+    "file": "front.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "tiger": {
+    "file": "tiger.png",
+    "prefix": "data:image/png;base64"
+  },
+  "leaf": {
+    "file": "leaf.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "leaf2": {
+    "file": "leaf2.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "curve": {
+    "file": "curve.png",
+    "prefix": "data:image/png;base64"
+  },
+  "photo1": {
+    "file": "photo1.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "photo2": {
+    "file": "photo2.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "photo3": {
+    "file": "photo3.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "photo4": {
+    "file": "photo4.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "photo5": {
+    "file": "photo5.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "photo6": {
+    "file": "photo6.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "photo7": {
+    "file": "photo7.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "photo8": {
+    "file": "photo8.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "photo9": {
+    "file": "photo9.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "photo10": {
+    "file": "photo10.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "photo11": {
+    "file": "photo11.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "attica": {
+    "file": "attica.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "sites": {
+    "file": "sites.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "stem": {
+    "file": "stem.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "egg1": {
+    "file": "egg1.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "egg2": {
+    "file": "egg2.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "egg3": {
+    "file": "egg3.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "egg4": {
+    "file": "egg4.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "egg5": {
+    "file": "egg5.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "K315": {
+    "file": "K315.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "G144": {
+    "file": "G144.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "G147": {
+    "file": "G147.jpeg",
+    "prefix": "data:image/jpeg;base64"
+  },
+  "martinou": {
+    "file": "martinou.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "grigorakis": {
+    "file": "grigorakis.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b83": {
+    "file": "b83.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b85": {
+    "file": "b85.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b86": {
+    "file": "b86.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b87": {
+    "file": "b87.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b88": {
+    "file": "b88.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b89": {
+    "file": "b89.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b90": {
+    "file": "b90.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b91": {
+    "file": "b91.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b93": {
+    "file": "b93.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b94": {
+    "file": "b94.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b96": {
+    "file": "b96.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b97": {
+    "file": "b97.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b98": {
+    "file": "b98.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "b99": {
+    "file": "b99.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "comparison-thorax": {
+    "file": "comparison-thorax.webp",
+    "prefix": "data:image/webp;base64"
+  },
+  "comparison-claw": {
+    "file": "comparison-claw.webp",
+    "prefix": "data:image/webp;base64"
+  }
+}
